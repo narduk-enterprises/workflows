@@ -104,9 +104,9 @@ on:
         description: >-
           JSON-encoded runner for the Xcode/Swift job. REQUIRED and
           deliberately without a default — resolve it from the runner-fleet
-          manifest for your repo (normally the apple-vm class,
-          '{"group":"apple-vm","labels":["self-hosted","macOS","X64","apple-vm"]}';
-          the laptop runs no CI). Decoded with fromJSON(), so the value must
+          manifest for your repo (normally the iMac org route,
+          '{"group":"apple","labels":["self-hosted","macOS","apple-org","apple-imac"]}';
+          the apple-vm VMs were retired 2026-11-29; the laptop runs no CI). Decoded with fromJSON(), so the value must
           be valid JSON.
         required: true
         type: string
